@@ -9,5 +9,5 @@
 - 64bit版Windows必須
     - Windows 10 Creators Update以降推奨。Windows 7/8.1では動作確認していません。
     - Windows 10 Fall Creators Updateで動作確認済。
-- .NET Framework 4.7以上のインストール必須
+- [.NET Framework 4.7](https://www.microsoft.com/net/download/thank-you/net47)以上のインストール必須
     - Windows 10 Creators Update以降は標準でインストール済。
