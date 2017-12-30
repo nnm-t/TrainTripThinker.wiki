@@ -6,6 +6,8 @@ Author: [Noname Kamisawa](https://github.com/nnm-t) ( [@nnm_t](https://twitter.c
 
 詳しい特徴は[Features](Features)を参照。
 
+![スクリーンショット](Images\TrainTripThinker.png)
+
 ## 動作環境
 [Requirement](Requirement)を参照されたし。
 
