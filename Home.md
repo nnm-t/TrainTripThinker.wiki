@@ -4,10 +4,10 @@ Author: [Noname Kamisawa](https://github.com/nnm-t) ( [@nnm_t](https://twitter.c
 ## これは何?
 鉄道旅行に特化した詳細な行程表を作成できるWindows用アプリケーションです。
 
-詳しい特徴は[Features](Features.md)を参照。
+詳しい特徴は[Features](Features)を参照。
 
 ## 動作環境
-[Requirement](Requirement.md)を参照されたし。
+[Requirement](Requirement)を参照されたし。
 
 ## 入手
 ### GitHubから直接入手
@@ -25,4 +25,4 @@ MSBuildなどを用いてご自身でビルドして下さい。
 頒布するバイナリは特別版となり、ライセンスが異なります。GitHubで公開しない要素を今後追加する予定です。
 
 ## 使い方
-HowToを参照。
+[HowTo](HowTo)を参照。
